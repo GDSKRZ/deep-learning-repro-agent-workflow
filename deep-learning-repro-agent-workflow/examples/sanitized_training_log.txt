@@ -1,0 +1,19 @@
+2026-05-12 10:00:01 INFO experiment=repro-baseline seed=42
+2026-05-12 10:00:02 INFO python=3.10 torch=2.5.1 cuda=12.4
+2026-05-12 10:00:05 INFO gpus=4 visible_devices=0,1,2,3
+2026-05-12 10:00:08 INFO dataset_root=/data/sanitized/demo_dataset train_images=12000 val_images=2000
+2026-05-12 10:00:15 INFO model=DemoNet parameters=48.2M amp=True batch_size=16 lr=0.0003
+2026-05-12 10:01:00 INFO epoch=1 step=50 loss=2.831 lr=0.000030 gpu_mem_mb=18420
+2026-05-12 10:02:00 INFO epoch=1 step=100 loss=2.411 lr=0.000060 gpu_mem_mb=18610
+2026-05-12 10:03:00 INFO epoch=1 step=150 loss=2.103 lr=0.000090 gpu_mem_mb=18805
+2026-05-12 10:04:00 WARNING dataloader worker 2 slow batch_time=3.82s
+2026-05-12 10:05:00 INFO epoch=1 step=200 loss=1.982 lr=0.000120 gpu_mem_mb=18830
+2026-05-12 10:06:00 INFO epoch=1 step=250 loss=1.876 lr=0.000150 gpu_mem_mb=18840
+2026-05-12 10:07:30 INFO validation epoch=1 metric_top1=0.412 metric_loss=1.734
+2026-05-12 10:08:00 INFO checkpoint saved path=/outputs/sanitized/repro-baseline/epoch_001.pt
+2026-05-12 10:11:00 INFO epoch=2 step=50 loss=1.704 lr=0.000180 gpu_mem_mb=18920
+2026-05-12 10:12:00 INFO epoch=2 step=100 loss=1.621 lr=0.000210 gpu_mem_mb=18940
+2026-05-12 10:13:00 INFO epoch=2 step=150 loss=1.580 lr=0.000240 gpu_mem_mb=18950
+2026-05-12 10:14:00 WARNING validation metric plateau detected window=2
+2026-05-12 10:15:00 ERROR FileNotFoundError: missing annotation file /data/sanitized/demo_dataset/val/annotations.json
+2026-05-12 10:15:00 ERROR training aborted during validation
